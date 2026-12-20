@@ -79,8 +79,30 @@ Through this process, I learned the importance of maintaining secure, organized,
 ---
 ## Enhancement Two: Algorithms and Data Structures
 
-[Enhanced Source Code](https://github.com/calebrj03/cs465-fullstack/tree/cs499-milestone3)
+### Artifact Description
 
+For this enhancement, I continued working on Travlr Getaways, focusing on improving how administrators search, sort, and filter travel packages.
+
+### Enhancement Narrative
+
+I selected this artifact because it provided an opportunity to apply algorithms and data structures to a practical application.
+
+I implemented a case-insensitive search algorithm that allows administrators to find trips by name or trip code. I also added alphabetical sorting, price sorting, and maximum-price filtering.
+
+I used separate arrays to maintain the original trip data and display the filtered results. This allowed multiple search, sorting, and filtering operations to work together without modifying the original data.
+
+I tested each feature individually and together to ensure the application displayed the correct results, including when no matching trips were found.
+
+### Skills and Course Outcomes
+
+These enhancements demonstrate my ability to apply algorithms, manipulate data structures, and develop practical solutions that improve application usability.
+
+Through this process, I strengthened my understanding of linear search, array filtering, sorting algorithms, and the importance of preserving original data.
+
+### Source Code
+
+- [Original Artifact](https://github.com/calebrj03/cs465-fullstack/tree/module7)
+- [Enhanced Artifact](https://github.com/calebrj03/cs465-fullstack/tree/cs499-milestone3)
 ---
 
 ## Enhancement Three: Databases
