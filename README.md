@@ -54,10 +54,29 @@ Code review video will be added here.
 
 ## Enhancement One: Software Design and Engineering
 
-[Enhanced Source Code](https://github.com/calebrj03/cs465-fullstack/tree/cs499-milestone2)
+### Artifact Description
 
+Travlr Getaways is a full-stack travel web application originally developed in CS-465. The application uses MongoDB, Express, Angular, and Node.js to provide customer-facing and administrative interfaces.
+
+### Enhancement Narrative
+
+I selected this artifact because it demonstrates my ability to develop, maintain, and improve a full-stack application. My enhancements focused on improving security, reliability, and code organization.
+
+I improved JWT authentication and authorization to protect administrative operations from unauthorized access. I also strengthened password security by increasing PBKDF2 hashing iterations from 1,000 to 600,000 while maintaining compatibility with existing accounts.
+
+Additionally, I improved error handling, reorganized authentication middleware, and updated communication between the front end and back end.
+
+### Skills and Course Outcomes
+
+These enhancements demonstrate my ability to apply software engineering principles, use industry-standard technologies, and develop a security mindset. I also strengthened my understanding of how different components of a full-stack application work together.
+
+Through this process, I learned the importance of maintaining secure, organized, and reliable software while preserving existing functionality.
+
+### Source Code
+
+- [Original Artifact](https://github.com/calebrj03/cs465-fullstack/tree/module7)
+- [Enhanced Artifact](https://github.com/calebrj03/cs465-fullstack/tree/cs499-milestone2)
 ---
-
 ## Enhancement Two: Algorithms and Data Structures
 
 [Enhanced Source Code](https://github.com/calebrj03/cs465-fullstack/tree/cs499-milestone3)
