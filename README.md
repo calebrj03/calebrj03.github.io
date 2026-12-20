@@ -1,2 +1,70 @@
-# calebrj03.github.io
-Caleb Johnson – Computer Science ePortfolio | SNHU CS-499 Capstone
+# Caleb Johnson – Computer Science ePortfolio
+
+Southern New Hampshire University  
+Bachelor of Science in Computer Science  
+CS-499 Computer Science Capstone
+
+## Professional Self-Assessment
+
+Throughout my time in the Computer Science program at Southern New Hampshire University, I have developed skills in software development, algorithms, databases, and cybersecurity. Completing my coursework and developing this ePortfolio has allowed me to reflect on my growth as a computer science professional and demonstrate how I can apply these skills to real-world problems.
+
+### Collaboration and Communication
+
+Throughout the program, I have learned the importance of collaboration, communication, and organization when developing software. Participating in discussions, reviewing code, and documenting projects has helped me improve my ability to communicate technical information. My professional experience in logistics has also reinforced the importance of teamwork, problem-solving, and attention to detail.
+
+### Software Design and Engineering
+
+I have gained experience developing applications using multiple programming languages and frameworks, including JavaScript, Python, C++, Angular, Express, and Node.js. Through my Travlr Getaways project, I developed a full-stack web application and improved its functionality, security, and organization. These experiences have helped me understand the importance of creating maintainable and reliable software.
+
+### Algorithms and Data Structures
+
+Throughout my coursework, I have learned how algorithms and data structures impact application performance and efficiency. I have gained experience evaluating different approaches to solving problems and understanding the trade-offs between different solutions. My coursework in artificial intelligence also provided experience with machine learning and reinforcement learning.
+
+### Databases
+
+I have developed experience working with databases, including MongoDB, and integrating them into software applications. Through Travlr Getaways, I learned how to structure, retrieve, update, and manage data while maintaining consistency between the front end and back end of an application.
+
+### Security
+
+Developing a security mindset has been an important part of my education. Through my capstone enhancements, I improved authentication, authorization, password hashing, and error handling. These improvements demonstrate my understanding of protecting sensitive information and preventing unauthorized access.
+
+### Professional Goals
+
+My goal is to apply my computer science education alongside my professional experience in logistics. I am interested in opportunities involving technology, data analysis, software development, and improving business operations. The skills I have developed throughout this program will allow me to continue growing professionally and contribute to an organization through technical knowledge and problem-solving.
+
+### Portfolio Overview
+
+For my capstone project, I selected Travlr Getaways, a full-stack web application originally developed in CS-465. The application uses the MEAN stack, which consists of MongoDB, Express, Angular, and Node.js.
+
+I selected this artifact because it provided an opportunity to demonstrate my skills across all three enhancement categories: software design and engineering, algorithms and data structures, and databases. The following sections demonstrate the original application, the improvements I implemented, and how these enhancements align with the computer science program outcomes.
+
+---
+
+## Code Review
+
+Code review video will be added here.
+
+---
+
+## Original Artifact
+
+[Original Travlr Getaways Source Code](https://github.com/calebrj03/cs465-fullstack/tree/module7)
+
+---
+
+## Enhancement One: Software Design and Engineering
+
+[Enhanced Source Code](https://github.com/calebrj03/cs465-fullstack/tree/cs499-milestone2)
+
+---
+
+## Enhancement Two: Algorithms and Data Structures
+
+[Enhanced Source Code](https://github.com/calebrj03/cs465-fullstack/tree/cs499-milestone3)
+
+---
+
+## Enhancement Three: Databases
+
+[Enhanced Source Code](https://github.com/calebrj03/cs465-fullstack/tree/cs499-milestone4)
+
