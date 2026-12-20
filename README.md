@@ -107,5 +107,29 @@ Through this process, I strengthened my understanding of linear search, array fi
 
 ## Enhancement Three: Databases
 
-[Enhanced Source Code](https://github.com/calebrj03/cs465-fullstack/tree/cs499-milestone4)
+### Artifact Description
+
+For my final enhancement, I continued working on Travlr Getaways, focusing on improving the MongoDB database, data integrity, and query efficiency.
+
+### Enhancement Narrative
+
+I selected this artifact because it provided an opportunity to improve how data is stored, validated, and retrieved within a full-stack application.
+
+I enhanced the MongoDB schema by requiring unique trip codes, adding database indexes, and implementing automatic timestamps. I also changed the price field from a string to a number and added validation to prevent invalid or negative prices.
+
+Additionally, I implemented database-level sorting and filtering, allowing MongoDB to process queries directly rather than relying entirely on the front end. I also improved error handling for duplicate records, invalid data, and internal database errors.
+
+These improvements help maintain data integrity, support efficient queries, and improve the overall reliability of the application.
+
+### Skills and Course Outcomes
+
+These enhancements demonstrate my ability to design and improve databases, implement data validation, and use database queries to solve practical problems.
+
+Through this process, I strengthened my understanding of MongoDB, Mongoose, database indexing, schema design, and error handling. I also learned the importance of maintaining accurate and consistent data throughout a full-stack application.
+
+### Source Code
+
+- [Original Artifact](https://github.com/calebrj03/cs465-fullstack/tree/module7)
+- [Enhanced Artifact](https://github.com/calebrj03/cs465-fullstack/tree/cs499-milestone4)
+
 
