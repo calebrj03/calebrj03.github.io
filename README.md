@@ -42,7 +42,15 @@ I selected this artifact because it provided an opportunity to demonstrate my sk
 
 ## Code Review
 
-Code review video will be added here.
+This code review examines the original Travlr Getaways application and identifies opportunities for improvement across three areas:
+
+- Software Design and Engineering
+- Algorithms and Data Structures
+- Databases
+
+The video discusses the original functionality, areas for improvement, and planned enhancements for my Computer Science Capstone project.
+
+[Watch My CS-499 Code Review Video](https://youtu.be/FIynVv2okx0)
 
 ---
 
